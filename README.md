@@ -1,5 +1,4 @@
-<img width="1294" height="732" alt="dashboard_pagina2" src="https://github.com/user-attachments/assets/c458424b-032f-4c1d-b877-b0cdf10b6780" />
-<img width="1289" height="736" alt="dashboard_pagina1" src="https://github.com/user-attachments/assets/d1b7a3f6-8c68-426c-8314-7bc06782f0c4" />
+
 # olist-ecommerce-bi-analysis
 Análisis comercial y logístico de +96.000 órdenes de Olist E-Commerce mediante Python, Power BI y metodología PACE: Pareto de ventas, cumplimiento de entregas, correlación de Spearman y costos de flete.
 
@@ -29,10 +28,10 @@ Diagnóstico integral de más de **96.000 órdenes** del marketplace brasileño 
 ## Dashboard Interactivo (Power BI)
 
 ### Vista 1: Resumen Ejecutivo Comercial y Satisfacción
-![Resumen Comercial](dashboard_pagina1.png)
+<img width="1294" height="732" alt="dashboard_pagina2" src="https://github.com/user-attachments/assets/c458424b-032f-4c1d-b877-b0cdf10b6780" />
 
 ### Vista 2: Diagnóstico Logístico y Costo de Envío
-![Diagnóstico Logístico](dashboard_pagina2.png)
+<img width="1289" height="736" alt="dashboard_pagina1" src="https://github.com/user-attachments/assets/d1b7a3f6-8c68-426c-8314-7bc06782f0c4" />
 
 ---
 
